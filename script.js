@@ -59,7 +59,7 @@ form.addEventListener("submit", function (e) {
 
         console.log("SUCCESS!", response);
 
-        alert("🎉 Admission Submitted Successfully!\n\nWe will contact you soon.");
+        alert("Admission Submitted Successfully!\n\nWe will contact you soon.");
 
         form.reset();
 
